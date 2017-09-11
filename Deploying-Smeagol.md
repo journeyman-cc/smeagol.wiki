@@ -36,7 +36,7 @@ The problem with this is that unless the environment variables (see above) were 
 
 ## Experimental Docker image
 
-You can now run Smeagol as a [Docker](http://www.docker.com) image. Read more about [[Using the Docker Image]].
+You can now run Smeagol as a [Docker](http://www.docker.com) image.
 
 To run my Docker image, use
 
