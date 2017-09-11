@@ -1,4 +1,3 @@
-Welcome to the smeagol wiki!
 ![One wiki to rule them all](https://www.weft.scot/images/smeagol.png)
 
 # Welcome to Smeagol!
